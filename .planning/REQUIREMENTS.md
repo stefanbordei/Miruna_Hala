@@ -87,11 +87,11 @@
 |-------------|-------|--------|
 | INFRA-01 | Phase 1 | Done |
 | INFRA-02 | Phase 1 | Done |
-| GAME-01 | Phase 2 | Pending |
-| GAME-02 | Phase 2 | Pending |
-| GAME-03 | Phase 2 | Pending |
-| GAME-05 | Phase 2 | Pending |
-| GAME-06 | Phase 2 | Pending |
+| GAME-01 | Phase 2 | Done |
+| GAME-02 | Phase 2 | Done |
+| GAME-03 | Phase 2 | Done |
+| GAME-05 | Phase 2 | Done |
+| GAME-06 | Phase 2 | Done |
 | GAME-07 | Phase 3 | Pending |
 | GAME-08 | Phase 3 | Pending |
 | VIS-02 | Phase 3 | Pending |
@@ -124,4 +124,4 @@
 
 ---
 *Requirements defined: 2026-02-20*
-*Last updated: 2026-02-20 — Phase 1 (INFRA-01, INFRA-02) complete*
+*Last updated: 2026-02-20 — Phase 2 (GAME-01, GAME-02, GAME-03, GAME-05, GAME-06) complete*

@@ -13,7 +13,7 @@ Eight phases build the game from the ground up along a strict dependency chain: 
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Scaffolding** - Vite + React 19 + TypeScript + Tailwind v4 + Framer Motion project with all assets imported and types defined *(completed 2026-02-20)*
-- [ ] **Phase 2: Core Game Logic** - useGameState hook with full game loop: shuffle, flip, match detection, board lock, timer
+- [x] **Phase 2: Core Game Logic** - useGameState hook with full game loop: shuffle, flip, match detection, board lock, timer *(completed 2026-02-20)*
 - [ ] **Phase 3: Game Board UI** - Card component and GameBoard wired to game hook; core loop fully playable end-to-end
 - [ ] **Phase 4: Difficulty and Menu** - DifficultyPicker, MenuScreen, screen router; difficulty drives grid layout and card count
 - [ ] **Phase 5: Sound** - useGameSounds hook with howler; flip/match/mismatch/win SFX; mute toggle; lazy AudioContext
@@ -123,7 +123,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Scaffolding | 1/1 | Complete | 2026-02-20 |
-| 2. Core Game Logic | 0/1 | Planning complete | - |
+| 2. Core Game Logic | 1/1 | Complete | 2026-02-20 |
 | 3. Game Board UI | 0/? | Not started | - |
 | 4. Difficulty and Menu | 0/? | Not started | - |
 | 5. Sound | 0/? | Not started | - |
