@@ -92,11 +92,11 @@
 | GAME-03 | Phase 2 | Done |
 | GAME-05 | Phase 2 | Done |
 | GAME-06 | Phase 2 | Done |
-| GAME-07 | Phase 3 | Pending |
-| GAME-08 | Phase 3 | Pending |
-| VIS-02 | Phase 3 | Pending |
-| VIS-03 | Phase 3 | Pending |
-| VIS-05 | Phase 3 | Pending |
+| GAME-07 | Phase 3 | Done |
+| GAME-08 | Phase 3 | Done |
+| VIS-02 | Phase 3 | Done |
+| VIS-03 | Phase 3 | Done |
+| VIS-05 | Phase 3 | Done |
 | GAME-04 | Phase 4 | Pending |
 | VIS-01 | Phase 4 | Pending |
 | VIS-04 | Phase 4 | Pending |
@@ -124,4 +124,4 @@
 
 ---
 *Requirements defined: 2026-02-20*
-*Last updated: 2026-02-20 — Phase 2 (GAME-01, GAME-02, GAME-03, GAME-05, GAME-06) complete*
+*Last updated: 2026-02-20 — Phase 3 (GAME-07, GAME-08, VIS-02, VIS-03, VIS-05) complete*

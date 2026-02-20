@@ -5,23 +5,23 @@
 See: .planning/PROJECT.md (updated 2026-02-20)
 
 **Core value:** Card-matching gameplay must feel smooth and satisfying — flip animations, match detection, and visual feedback must work flawlessly
-**Current focus:** Phase 3 - Game Board UI
+**Current focus:** Phase 4 - Difficulty and Menu
 
 ## Current Position
 
-Phase: 3 of 8 (Game Board UI)
+Phase: 4 of 8 (Difficulty and Menu)
 Plan: 0 of ? in current phase
 Status: Ready to plan
-Last activity: 2026-02-20 — Phase 2 (Core Game Logic) verified and complete
+Last activity: 2026-02-20 — Phase 3 (Game Board UI) verified and complete
 
-Progress: [██░░░░░░░░] 25%
+Progress: [████░░░░░░] 37%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 2
-- Average duration: 3.5min
-- Total execution time: 0.12 hours
+- Total plans completed: 3
+- Average duration: 2.7min
+- Total execution time: 0.13 hours
 
 **By Phase:**
 
@@ -29,10 +29,11 @@ Progress: [██░░░░░░░░] 25%
 |-------|-------|-------|----------|
 | 01-scaffolding | 1 | 4min | 4min |
 | 02-core-game-logic | 1 | 3min | 3min |
+| 03-game-board-ui | 1 | 1min | 1min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (4min), 02-01 (3min)
-- Trend: stable
+- Last 5 plans: 01-01 (4min), 02-01 (3min), 03-01 (1min)
+- Trend: accelerating
 
 *Updated after each plan completion*
 
@@ -53,6 +54,9 @@ Recent decisions affecting current work:
 - [01-01]: All image filenames normalized to kebab-case with numeric suffixes for duplicates
 - [02-01]: Phase set to 'playing' directly on initGame (not 'dealing') -- dealing animation is Phase 3 UI concern
 - [02-01]: Added vitest/config types to tsconfig.node.json for build compatibility with test config
+- [03-01]: CSS 3D flip uses Tailwind arbitrary properties [perspective:600px] [transform-style:preserve-3d] [backface-visibility:hidden]
+- [03-01]: Card uses button element for native keyboard accessibility
+- [03-01]: Game hardcoded to medium difficulty (4x4, 8 pairs) for Phase 3
 
 ### Pending Todos
 
@@ -66,5 +70,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-02-20
-Stopped at: Phase 2 complete, verified, ready for Phase 3 planning
+Stopped at: Phase 3 complete, verified in browser, ready for Phase 4 planning
 Resume file: None
