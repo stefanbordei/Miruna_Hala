@@ -85,8 +85,8 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| INFRA-01 | Phase 1 | Pending |
-| INFRA-02 | Phase 1 | Pending |
+| INFRA-01 | Phase 1 | Done |
+| INFRA-02 | Phase 1 | Done |
 | GAME-01 | Phase 2 | Pending |
 | GAME-02 | Phase 2 | Pending |
 | GAME-03 | Phase 2 | Pending |
@@ -124,4 +124,4 @@
 
 ---
 *Requirements defined: 2026-02-20*
-*Last updated: 2026-02-20 — traceability mapped after roadmap creation*
+*Last updated: 2026-02-20 — Phase 1 (INFRA-01, INFRA-02) complete*
