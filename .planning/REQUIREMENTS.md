@@ -97,24 +97,24 @@
 | VIS-02 | Phase 3 | Done |
 | VIS-03 | Phase 3 | Done |
 | VIS-05 | Phase 3 | Done |
-| GAME-04 | Phase 4 | Pending |
-| VIS-01 | Phase 4 | Pending |
-| VIS-04 | Phase 4 | Pending |
-| SND-01 | Phase 5 | Pending |
-| SND-02 | Phase 5 | Pending |
-| SND-03 | Phase 5 | Pending |
-| SND-04 | Phase 5 | Pending |
-| SND-05 | Phase 5 | Pending |
-| SND-06 | Phase 5 | Pending |
-| PERS-01 | Phase 6 | Pending |
-| PERS-02 | Phase 6 | Pending |
-| PERS-03 | Phase 6 | Pending |
-| PERS-04 | Phase 6 | Pending |
-| PERS-05 | Phase 6 | Pending |
-| ANIM-01 | Phase 7 | Pending |
-| ANIM-02 | Phase 7 | Pending |
-| ANIM-03 | Phase 7 | Pending |
-| ANIM-04 | Phase 7 | Pending |
+| GAME-04 | Phase 4 | Done |
+| VIS-01 | Phase 4 | Done |
+| VIS-04 | Phase 4 | Done |
+| SND-01 | Phase 5 | Done |
+| SND-02 | Phase 5 | Done |
+| SND-03 | Phase 5 | Done |
+| SND-04 | Phase 5 | Done |
+| SND-05 | Phase 5 | Done |
+| SND-06 | Phase 5 | Done |
+| PERS-01 | Phase 6 | Done |
+| PERS-02 | Phase 6 | Done |
+| PERS-03 | Phase 6 | Done |
+| PERS-04 | Phase 6 | Done |
+| PERS-05 | Phase 6 | Done |
+| ANIM-01 | Phase 7 | Done |
+| ANIM-02 | Phase 7 | Done |
+| ANIM-03 | Phase 7 | Done |
+| ANIM-04 | Phase 7 | Done |
 | INFRA-03 | Phase 8 | Pending |
 
 **Coverage:**
@@ -124,4 +124,4 @@
 
 ---
 *Requirements defined: 2026-02-20*
-*Last updated: 2026-02-20 — Phase 3 (GAME-07, GAME-08, VIS-02, VIS-03, VIS-05) complete*
+*Last updated: 2026-02-20 — Phase 7 (ANIM-01 through ANIM-04) complete*

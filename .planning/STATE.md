@@ -5,14 +5,14 @@
 See: .planning/PROJECT.md (updated 2026-02-20)
 
 **Core value:** Card-matching gameplay must feel smooth and satisfying — flip animations, match detection, and visual feedback must work flawlessly
-**Current focus:** Phase 7 - Animation Polish
+**Current focus:** Phase 8 - Testing and Verification
 
 ## Current Position
 
-Phase: 7 of 8 (Animation Polish)
-Plan: 2 of 2 in current phase
-Status: Phase 7 complete
-Last activity: 2026-02-20 — Phase 7 Plan 2 (Victory Confetti) complete
+Phase: 8 of 8 (Testing and Verification)
+Plan: 0 of ? in current phase
+Status: Ready to plan
+Last activity: 2026-02-20 — Phase 7 (Animation Polish) verified and complete
 
 Progress: [█████████░] 88%
 
@@ -33,10 +33,10 @@ Progress: [█████████░] 88%
 | 04-difficulty-and-menu | 1 | 2min | 2min |
 | 05-sound | 2 | 7min | 7min |
 | 06-persistence | 2 | 4min | 2min |
-| 07-animation-polish | 1 | 1min | 1min |
+| 07-animation-polish | 2 | 3min | 1.5min |
 
 **Recent Trend:**
-- Last 5 plans: 05-01 (4min), 05-02 (2min), 06-01 (2min), 06-02 (2min), 07-01 (1min)
+- Last 5 plans: 05-02 (2min), 06-01 (2min), 06-02 (2min), 07-01 (1min), 07-02 (2min)
 - Trend: steady/improving
 
 *Updated after each plan completion*
@@ -78,6 +78,7 @@ Recent decisions affecting current work:
 - [07-01]: Inline style backfaceVisibility + WebkitBackfaceVisibility on motion.div for Safari compatibility (Tailwind class unreliable)
 - [07-01]: Safety setTimeout fallback for dealing phase in case onAnimationComplete does not fire
 - [07-01]: initGame now sets phase to 'dealing'; startGame() transitions to 'playing' after deal animation
+- [07-02]: canvas-confetti called imperatively in useEffect (no React wrapper needed)
 
 ### Pending Todos
 
@@ -90,5 +91,5 @@ None — sound asset blocker resolved (Python-generated MP3 placeholder files)
 ## Session Continuity
 
 Last session: 2026-02-20
-Stopped at: Completed 07-01-PLAN.md — card flip, deal stagger, match glow animations
+Stopped at: Phase 7 complete, verified, ready for Phase 8 planning
 Resume file: None

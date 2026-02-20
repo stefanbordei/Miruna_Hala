@@ -18,7 +18,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [x] **Phase 4: Difficulty and Menu** - DifficultyPicker, MenuScreen, screen router; difficulty drives grid layout and card count *(completed 2026-02-20)*
 - [x] **Phase 5: Sound** - useGameSounds hook with howler; flip/match/mismatch/win SFX; mute toggle; lazy AudioContext *(completed 2026-02-20)*
 - [x] **Phase 6: Persistence** - useLeaderboard hook; best score and top-5 named leaderboard per difficulty; player name prompt *(completed 2026-02-20)*
-- [ ] **Phase 7: Animation Polish** - Full Framer Motion 3D card flip, staggered deal, match glow, mismatch shake, win confetti
+- [x] **Phase 7: Animation Polish** - Full Framer Motion 3D card flip, staggered deal, match glow, mismatch shake, win confetti *(completed 2026-02-20)*
 - [ ] **Phase 8: Testing and Verification** - Full Playwright E2E suite; production build verification; browser edge-case testing
 
 ## Phase Details
@@ -114,8 +114,8 @@ Plans:
   4. A confetti or particle celebration plays when the final pair is matched
 **Plans:** 2 plans
 Plans:
-- [ ] 07-01-PLAN.md — Framer Motion 3D card flip, match glow, staggered deal animation
-- [ ] 07-02-PLAN.md — Victory confetti celebration with canvas-confetti
+- [x] 07-01-PLAN.md — Framer Motion 3D card flip, match glow, staggered deal animation
+- [x] 07-02-PLAN.md — Victory confetti celebration with canvas-confetti
 
 ### Phase 8: Testing and Verification
 **Goal**: A Playwright E2E suite catches regressions; the production build passes all asset, audio, and layout checks across Chrome and Safari
@@ -141,5 +141,5 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
 | 4. Difficulty and Menu | 1/1 | Complete | 2026-02-20 |
 | 5. Sound | 2/2 | Complete | 2026-02-20 |
 | 6. Persistence | 2/2 | Complete | 2026-02-20 |
-| 7. Animation Polish | 0/2 | Not started | - |
+| 7. Animation Polish | 2/2 | Complete | 2026-02-20 |
 | 8. Testing and Verification | 0/? | Not started | - |
