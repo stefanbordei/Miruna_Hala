@@ -38,6 +38,7 @@ Progress: [█████░░░░░] 50%
 
 *Updated after each plan completion*
 | Phase 05 P01 | 2min | 2 tasks | 6 files |
+| Phase 05-sound P02 | 5 | 1 tasks | 2 files |
 
 ## Accumulated Context
 
@@ -66,6 +67,7 @@ Recent decisions affecting current work:
 - [04-01]: VictoryScreen heading changed to "Felicitari!" (Romanian)
 - [Phase 05]: soundStore uses module-level Howl vars (not Zustand state) and lazy initSounds() to avoid serialization issues and autoplay policy
 - [Phase 05]: MP3 placeholder files generated via Python MP3 frame construction (ffmpeg unavailable, afconvert cannot produce MP3)
+- [Phase 05-sound]: Used inline SVG icons for mute/unmute states to avoid emoji rendering inconsistencies
 
 ### Pending Todos
 
