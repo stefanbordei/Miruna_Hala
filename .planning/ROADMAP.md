@@ -19,7 +19,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [x] **Phase 5: Sound** - useGameSounds hook with howler; flip/match/mismatch/win SFX; mute toggle; lazy AudioContext *(completed 2026-02-20)*
 - [x] **Phase 6: Persistence** - useLeaderboard hook; best score and top-5 named leaderboard per difficulty; player name prompt *(completed 2026-02-20)*
 - [x] **Phase 7: Animation Polish** - Full Framer Motion 3D card flip, staggered deal, match glow, mismatch shake, win confetti *(completed 2026-02-20)*
-- [ ] **Phase 8: Testing and Verification** - Full Playwright E2E suite; production build verification; browser edge-case testing
+- [x] **Phase 8: Testing and Verification** - Full Playwright E2E suite; production build verification; browser edge-case testing *(completed 2026-02-20)*
 
 ## Phase Details
 
@@ -128,8 +128,8 @@ Plans:
   4. Safari shows no card face bleed-through during the 3D flip animation
 **Plans:** 2 plans
 Plans:
-- [ ] 08-01-PLAN.md — Playwright E2E test suite with all five required scenarios
-- [ ] 08-02-PLAN.md — Browser-specific human verification (Safari 3D flip, Chrome audio)
+- [x] 08-01-PLAN.md — Playwright E2E test suite with all five required scenarios
+- [x] 08-02-PLAN.md — Browser-specific human verification (Safari 3D flip, Chrome audio)
 
 ## Progress
 
@@ -145,4 +145,4 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
 | 5. Sound | 2/2 | Complete | 2026-02-20 |
 | 6. Persistence | 2/2 | Complete | 2026-02-20 |
 | 7. Animation Polish | 2/2 | Complete | 2026-02-20 |
-| 8. Testing and Verification | 0/2 | Not started | - |
+| 8. Testing and Verification | 2/2 | Complete | 2026-02-20 |

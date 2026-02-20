@@ -115,7 +115,7 @@
 | ANIM-02 | Phase 7 | Done |
 | ANIM-03 | Phase 7 | Done |
 | ANIM-04 | Phase 7 | Done |
-| INFRA-03 | Phase 8 | Pending |
+| INFRA-03 | Phase 8 | Done |
 
 **Coverage:**
 - v1 requirements: 31 total
@@ -124,4 +124,4 @@
 
 ---
 *Requirements defined: 2026-02-20*
-*Last updated: 2026-02-20 — Phase 7 (ANIM-01 through ANIM-04) complete*
+*Last updated: 2026-02-20 — Phase 8 (INFRA-03) complete — ALL v1 requirements done*
