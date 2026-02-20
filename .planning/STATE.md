@@ -5,23 +5,23 @@
 See: .planning/PROJECT.md (updated 2026-02-20)
 
 **Core value:** Card-matching gameplay must feel smooth and satisfying — flip animations, match detection, and visual feedback must work flawlessly
-**Current focus:** Phase 5 - Sound
+**Current focus:** Phase 6 - Persistence
 
 ## Current Position
 
-Phase: 5 of 8 (Sound)
+Phase: 6 of 8 (Persistence)
 Plan: 1 of 2 in current phase
 Status: In progress
-Last activity: 2026-02-20 — Phase 5 Plan 1 (Sound Infrastructure) complete
+Last activity: 2026-02-20 — Phase 6 Plan 1 (leaderboard persistence store + VictoryScreen name prompt) complete
 
-Progress: [█████░░░░░] 50%
+Progress: [███████░░░] 68%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 4
-- Average duration: 2.5min
-- Total execution time: 0.17 hours
+- Total plans completed: 7
+- Average duration: 2.7min
+- Total execution time: 0.31 hours
 
 **By Phase:**
 
@@ -31,14 +31,14 @@ Progress: [█████░░░░░] 50%
 | 02-core-game-logic | 1 | 3min | 3min |
 | 03-game-board-ui | 1 | 1min | 1min |
 | 04-difficulty-and-menu | 1 | 2min | 2min |
+| 05-sound | 2 | 7min | 7min |
+| 06-persistence | 1 | 2min | 2min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (4min), 02-01 (3min), 03-01 (1min), 04-01 (2min)
-- Trend: accelerating
+- Last 5 plans: 03-01 (1min), 04-01 (2min), 05-01 (4min), 05-02 (2min), 06-01 (2min)
+- Trend: steady
 
 *Updated after each plan completion*
-| Phase 05 P01 | 2min | 2 tasks | 6 files |
-| Phase 05-sound P02 | 5 | 1 tasks | 2 files |
 
 ## Accumulated Context
 
@@ -68,6 +68,10 @@ Recent decisions affecting current work:
 - [Phase 05]: soundStore uses module-level Howl vars (not Zustand state) and lazy initSounds() to avoid serialization issues and autoplay policy
 - [Phase 05]: MP3 placeholder files generated via Python MP3 frame construction (ffmpeg unavailable, afconvert cannot produce MP3)
 - [Phase 05-sound]: Used inline SVG icons for mute/unmute states to avoid emoji rendering inconsistencies
+- [06-01]: safeLocalStorage wrapper returns null on error — Zustand uses defaults on null, preventing crashes from corrupted data
+- [06-01]: computeScore = moves*100 + timeSeconds — moves weighted 100x, time as tiebreaker
+- [06-01]: Auto-record silent personal best on VictoryScreen mount via useEffect when new best but not top-5 qualifier
+- [06-01]: Inline name prompt inside VictoryScreen; no separate modal overlay needed
 
 ### Pending Todos
 
@@ -80,5 +84,5 @@ None — sound asset blocker resolved (Python-generated MP3 placeholder files)
 ## Session Continuity
 
 Last session: 2026-02-20
-Stopped at: Completed 05-01-PLAN.md — sound infrastructure (soundStore + useSoundEffects) done
+Stopped at: Completed 06-01-PLAN.md (leaderboard persistence store + VictoryScreen name prompt)
 Resume file: None
