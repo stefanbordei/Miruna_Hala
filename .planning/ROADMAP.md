@@ -58,7 +58,9 @@ Plans:
   3. Completing all pairs triggers a victory screen showing move count and elapsed time
   4. "Play Again" on the victory screen resets the board and timer without reloading the page
   5. The layout adapts correctly to at least three viewport widths (mobile, tablet, desktop)
-**Plans**: TBD
+**Plans:** 1 plan
+Plans:
+- [ ] 03-01-PLAN.md — Game board components, card flip, preloading, timer, victory screen
 
 ### Phase 4: Difficulty and Menu
 **Goal**: Players choose Easy, Medium, or Hard before the game starts; the selected difficulty controls grid dimensions and card count; the menu provides the first user gesture required for AudioContext
@@ -118,13 +120,13 @@ Plans:
 ## Progress
 
 **Execution Order:**
-Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8
+Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Scaffolding | 1/1 | Complete | 2026-02-20 |
 | 2. Core Game Logic | 1/1 | Complete | 2026-02-20 |
-| 3. Game Board UI | 0/? | Not started | - |
+| 3. Game Board UI | 0/1 | Not started | - |
 | 4. Difficulty and Menu | 0/? | Not started | - |
 | 5. Sound | 0/? | Not started | - |
 | 6. Persistence | 0/? | Not started | - |
