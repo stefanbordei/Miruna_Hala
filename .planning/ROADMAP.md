@@ -16,7 +16,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [x] **Phase 2: Core Game Logic** - useGameState hook with full game loop: shuffle, flip, match detection, board lock, timer *(completed 2026-02-20)*
 - [x] **Phase 3: Game Board UI** - Card component and GameBoard wired to game hook; core loop fully playable end-to-end *(completed 2026-02-20)*
 - [x] **Phase 4: Difficulty and Menu** - DifficultyPicker, MenuScreen, screen router; difficulty drives grid layout and card count *(completed 2026-02-20)*
-- [ ] **Phase 5: Sound** - useGameSounds hook with howler; flip/match/mismatch/win SFX; mute toggle; lazy AudioContext
+- [x] **Phase 5: Sound** - useGameSounds hook with howler; flip/match/mismatch/win SFX; mute toggle; lazy AudioContext *(completed 2026-02-20)*
 - [ ] **Phase 6: Persistence** - useLeaderboard hook; best score and top-5 named leaderboard per difficulty; player name prompt
 - [ ] **Phase 7: Animation Polish** - Full Framer Motion 3D card flip, staggered deal, match glow, mismatch shake, win confetti
 - [ ] **Phase 8: Testing and Verification** - Full Playwright E2E suite; production build verification; browser edge-case testing
@@ -86,8 +86,8 @@ Plans:
   4. Mute preference persists across game restarts within the same session
 **Plans:** 2 plans
 Plans:
-- [ ] 05-01-PLAN.md — Sound assets, sound store (Zustand), and useSoundEffects hook
-- [ ] 05-02-PLAN.md — MuteButton component, GameBoard integration, browser verification
+- [x] 05-01-PLAN.md — Sound assets, sound store (Zustand), and useSoundEffects hook
+- [x] 05-02-PLAN.md — MuteButton component, GameBoard integration, browser verification
 
 ### Phase 6: Persistence
 **Goal**: Players can see their best score and a named top-5 leaderboard per difficulty; all data survives page refresh; corrupted storage never crashes the game
@@ -98,7 +98,10 @@ Plans:
   2. On completing a game that qualifies for the top 5, the player is prompted to enter their name
   3. The leaderboard screen shows up to 5 named entries per difficulty, sorted by best score
   4. Manually corrupting localStorage (via DevTools) and reloading does not crash the game — it resets gracefully
-**Plans**: TBD
+**Plans:** 2 plans
+Plans:
+- [ ] 06-01-PLAN.md — Leaderboard store with persist middleware, VictoryScreen name prompt integration
+- [ ] 06-02-PLAN.md — LeaderboardScreen component, screen routing, menu navigation
 
 ### Phase 7: Animation Polish
 **Goal**: Every game event has satisfying animated feedback; the 3D card flip uses Framer Motion spring physics; the win screen celebrates with confetti
@@ -133,7 +136,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
 | 2. Core Game Logic | 1/1 | Complete | 2026-02-20 |
 | 3. Game Board UI | 1/1 | Complete | 2026-02-20 |
 | 4. Difficulty and Menu | 1/1 | Complete | 2026-02-20 |
-| 5. Sound | 0/2 | Not started | - |
-| 6. Persistence | 0/? | Not started | - |
+| 5. Sound | 2/2 | Complete | 2026-02-20 |
+| 6. Persistence | 0/2 | Not started | - |
 | 7. Animation Polish | 0/? | Not started | - |
 | 8. Testing and Verification | 0/? | Not started | - |
