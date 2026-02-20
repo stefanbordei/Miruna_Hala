@@ -71,7 +71,9 @@ Plans:
   2. Selecting Easy starts a 3x4 board (6 pairs); Medium starts a 4x4 board (8 pairs); Hard starts a 3x6 board (9 pairs)
   3. The card back displays the pixelated Super Neatza logo on every card
   4. The visual design reflects the show's colorful, playful energy (not a generic grey card game)
-**Plans**: TBD
+**Plans:** 1 plan
+Plans:
+- [ ] 04-01-PLAN.md — Menu screen, screen router, dynamic grid, brand theming, victory navigation
 
 ### Phase 5: Sound
 **Goal**: Sound effects play on every game event with no browser autoplay violations; players can mute and unmute at any time during play
@@ -127,7 +129,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
 | 1. Scaffolding | 1/1 | Complete | 2026-02-20 |
 | 2. Core Game Logic | 1/1 | Complete | 2026-02-20 |
 | 3. Game Board UI | 1/1 | Complete | 2026-02-20 |
-| 4. Difficulty and Menu | 0/? | Not started | - |
+| 4. Difficulty and Menu | 0/1 | Not started | - |
 | 5. Sound | 0/? | Not started | - |
 | 6. Persistence | 0/? | Not started | - |
 | 7. Animation Polish | 0/? | Not started | - |
