@@ -44,7 +44,9 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. Clicking a third card while match check is in progress has no effect (board locked)
   4. Move counter increments once per pair attempt, not once per card click
   5. Timer starts on the first card click and stops when the last pair is matched
-**Plans**: TBD
+**Plans:** 1 plan
+Plans:
+- [ ] 02-01-PLAN.md — Game state store, utilities, and comprehensive test suite
 
 ### Phase 3: Game Board UI
 **Goal**: The core game is fully playable end-to-end in the browser — flip cards, find all pairs, see the win screen, restart without a page reload
@@ -121,7 +123,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Scaffolding | 1/1 | Complete | 2026-02-20 |
-| 2. Core Game Logic | 0/? | Not started | - |
+| 2. Core Game Logic | 0/1 | Planning complete | - |
 | 3. Game Board UI | 0/? | Not started | - |
 | 4. Difficulty and Menu | 0/? | Not started | - |
 | 5. Sound | 0/? | Not started | - |
