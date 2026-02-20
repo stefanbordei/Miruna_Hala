@@ -10,28 +10,29 @@ See: .planning/PROJECT.md (updated 2026-02-20)
 ## Current Position
 
 Phase: 2 of 8 (Core Game Logic)
-Plan: 0 of ? in current phase
-Status: Ready to plan
-Last activity: 2026-02-20 — Phase 1 (Scaffolding) verified and complete
+Plan: 1 of 1 in current phase
+Status: Phase 2 complete
+Last activity: 2026-02-20 — Phase 2 Plan 1 (Core Game Logic) executed
 
-Progress: [█░░░░░░░░░] 12%
+Progress: [██░░░░░░░░] 25%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 1
-- Average duration: 4min
-- Total execution time: 0.07 hours
+- Total plans completed: 2
+- Average duration: 3.5min
+- Total execution time: 0.12 hours
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
 | 01-scaffolding | 1 | 4min | 4min |
+| 02-core-game-logic | 1 | 3min | 3min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (4min)
-- Trend: baseline
+- Last 5 plans: 01-01 (4min), 02-01 (3min)
+- Trend: stable
 
 *Updated after each plan completion*
 
@@ -50,6 +51,8 @@ Recent decisions affecting current work:
 - [Research]: Sound assets (flip.mp3, match.mp3, etc.) source not yet confirmed — confirm before Phase 5
 - [01-01]: Newer Vite 8 uses tsconfig types array for vite/client; created vite-env.d.ts for backward compat
 - [01-01]: All image filenames normalized to kebab-case with numeric suffixes for duplicates
+- [02-01]: Phase set to 'playing' directly on initGame (not 'dealing') -- dealing animation is Phase 3 UI concern
+- [02-01]: Added vitest/config types to tsconfig.node.json for build compatibility with test config
 
 ### Pending Todos
 
@@ -63,5 +66,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-02-20
-Stopped at: Phase 1 complete, verified, ready for Phase 2 planning
+Stopped at: Completed 02-01-PLAN.md -- Phase 2 complete, ready for Phase 3 planning
 Resume file: None
