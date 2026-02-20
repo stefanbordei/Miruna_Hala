@@ -15,7 +15,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [x] **Phase 1: Scaffolding** - Vite + React 19 + TypeScript + Tailwind v4 + Framer Motion project with all assets imported and types defined *(completed 2026-02-20)*
 - [x] **Phase 2: Core Game Logic** - useGameState hook with full game loop: shuffle, flip, match detection, board lock, timer *(completed 2026-02-20)*
 - [x] **Phase 3: Game Board UI** - Card component and GameBoard wired to game hook; core loop fully playable end-to-end *(completed 2026-02-20)*
-- [ ] **Phase 4: Difficulty and Menu** - DifficultyPicker, MenuScreen, screen router; difficulty drives grid layout and card count
+- [x] **Phase 4: Difficulty and Menu** - DifficultyPicker, MenuScreen, screen router; difficulty drives grid layout and card count *(completed 2026-02-20)*
 - [ ] **Phase 5: Sound** - useGameSounds hook with howler; flip/match/mismatch/win SFX; mute toggle; lazy AudioContext
 - [ ] **Phase 6: Persistence** - useLeaderboard hook; best score and top-5 named leaderboard per difficulty; player name prompt
 - [ ] **Phase 7: Animation Polish** - Full Framer Motion 3D card flip, staggered deal, match glow, mismatch shake, win confetti
@@ -84,7 +84,10 @@ Plans:
   2. Sound plays correctly on first card click in a fresh Chrome and Safari session (no silent game)
   3. The mute toggle is reachable from the game screen and silences all SFX immediately
   4. Mute preference persists across game restarts within the same session
-**Plans**: TBD
+**Plans:** 2 plans
+Plans:
+- [ ] 05-01-PLAN.md — Sound assets, sound store (Zustand), and useSoundEffects hook
+- [ ] 05-02-PLAN.md — MuteButton component, GameBoard integration, browser verification
 
 ### Phase 6: Persistence
 **Goal**: Players can see their best score and a named top-5 leaderboard per difficulty; all data survives page refresh; corrupted storage never crashes the game
@@ -129,8 +132,8 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
 | 1. Scaffolding | 1/1 | Complete | 2026-02-20 |
 | 2. Core Game Logic | 1/1 | Complete | 2026-02-20 |
 | 3. Game Board UI | 1/1 | Complete | 2026-02-20 |
-| 4. Difficulty and Menu | 0/1 | Not started | - |
-| 5. Sound | 0/? | Not started | - |
+| 4. Difficulty and Menu | 1/1 | Complete | 2026-02-20 |
+| 5. Sound | 0/2 | Not started | - |
 | 6. Persistence | 0/? | Not started | - |
 | 7. Animation Polish | 0/? | Not started | - |
 | 8. Testing and Verification | 0/? | Not started | - |
