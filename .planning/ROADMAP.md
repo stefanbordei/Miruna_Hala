@@ -126,7 +126,10 @@ Plans:
   2. `npm run build && npm run preview` produces no 404s for images and no missing Tailwind classes
   3. A fresh Chrome incognito session plays sound on the first card click without any console AudioContext errors
   4. Safari shows no card face bleed-through during the 3D flip animation
-**Plans**: TBD
+**Plans:** 2 plans
+Plans:
+- [ ] 08-01-PLAN.md — Playwright E2E test suite with all five required scenarios
+- [ ] 08-02-PLAN.md — Browser-specific human verification (Safari 3D flip, Chrome audio)
 
 ## Progress
 
@@ -142,4 +145,4 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
 | 5. Sound | 2/2 | Complete | 2026-02-20 |
 | 6. Persistence | 2/2 | Complete | 2026-02-20 |
 | 7. Animation Polish | 2/2 | Complete | 2026-02-20 |
-| 8. Testing and Verification | 0/? | Not started | - |
+| 8. Testing and Verification | 0/2 | Not started | - |
